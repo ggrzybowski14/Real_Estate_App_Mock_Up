@@ -1,0 +1,58 @@
+{
+  "metroArea": "Phoenix Metro",
+  "lastUpdated": "2026-03-01",
+  "rules": [
+    {
+      "propertyTypes": ["single_family", "townhome"],
+      "strategy": "long_term_rental",
+      "feasibilityFlag": "likely_allowed",
+      "notes": [
+        "Long-term rentals are generally permitted in residential zones.",
+        "Confirm HOA restrictions and local occupancy limits."
+      ],
+      "sourceCitations": [
+        "City zoning code summary 2026-01",
+        "County landlord-tenant portal"
+      ]
+    },
+    {
+      "propertyTypes": ["multifamily"],
+      "strategy": "house_hack",
+      "feasibilityFlag": "check_required",
+      "notes": [
+        "Owner-occupancy assumptions vary by financing program.",
+        "Unit reconfiguration may require permit review."
+      ],
+      "sourceCitations": [
+        "City planning ADU guidance note",
+        "County building permits FAQ"
+      ]
+    },
+    {
+      "propertyTypes": ["condo"],
+      "strategy": "fix_and_hold",
+      "feasibilityFlag": "check_required",
+      "notes": [
+        "Renovation scope depends on HOA bylaws.",
+        "Short-term rental use may be restricted by HOA or municipality."
+      ],
+      "sourceCitations": [
+        "Condo association bylaw templates",
+        "Municipal short-term rental bulletin"
+      ]
+    },
+    {
+      "propertyTypes": ["multifamily"],
+      "strategy": "appreciation_focus",
+      "feasibilityFlag": "likely_allowed",
+      "notes": [
+        "Area supports long-term hold strategy with transit-led demand.",
+        "Verify density overlays before structural changes."
+      ],
+      "sourceCitations": [
+        "Metro development plan summary",
+        "Planning and zoning district map"
+      ]
+    }
+  ]
+}
